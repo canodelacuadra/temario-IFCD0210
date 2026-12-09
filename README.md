@@ -1,12 +1,13 @@
-# Temario IFCD0210 — UF1841
+# Temario IFCD0210 — MF0491_3
 
-Repositorio público para **UF1841: Elaboración de documentos web mediante lenguajes de marcas**, dentro de **MF0491_3: Programación web en el entorno cliente**, certificado **IFCD0210 — Desarrollo de aplicaciones con tecnologías web**.
+Repositorio público con **solo el reparto de sesiones** del módulo **MF0491_3 — Programación web en el entorno cliente**, certificado **IFCD0210 — Desarrollo de aplicaciones con tecnologías web**.
 
-- **Duración:** 60 horas.
-- **Alcance:** solo UF1841, no el certificado completo.
-- **Contenido principal:** [temario.md](UF1841_Elaboracion_documentos_web_mediante_lenguajes_marca/temario.md).
+- **Duración:** 180 horas.
+- **UF1841:** 60 h — documentos web con lenguajes de marcas.
+- **UF1842:** 90 h — componentes software y multimedia con lenguajes de guión.
+- **UF1843:** 30 h — usabilidad y accesibilidad.
+- **Sesiones:** 4 h 15 min.
+- **Contenido:** [temario.md](temario.md).
 - **Ficha original:** [IFCD0210_ficha.pdf](IFCD0210_ficha.pdf).
-- **Referencia oficial:** [BOE-A-2011-19503, Anexo VIII](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19503).
-- Contenidos históricos pueden adaptarse a tecnologías modernas sin reducir objetivos.
-
-No incluye prototipos ni materiales completos; es una guía para revisar qué se aprende en las 60 horas.
+- **Referencia:** [BOE-A-2011-19503, Anexo VIII](https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19503).
+- Contenidos históricos se adaptan a tecnología actual; los objetivos se conservan.
