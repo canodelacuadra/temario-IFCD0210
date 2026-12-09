@@ -1,11 +1,11 @@
 # UF1841 — Elaboración de documentos web mediante lenguajes de marcas
 
-**Certificado:** IFCD0210 — Desarrollo de aplicaciones con tecnologías web  
-**Módulo:** MF0491_3 — Programación web en el entorno cliente  
-**Unidad formativa:** UF1841  
-**Duración:** 60 horas  
-**Sesiones:** 255 minutos; pausas incluidas  
-**Referencia:** BOE-A-2011-19503, Anexo VIII. Contenidos históricos se adaptan a tecnologías actuales sin reducir objetivos.
+- **Certificado:** IFCD0210 — Desarrollo de aplicaciones con tecnologías web
+- **Módulo:** MF0491_3 — Programación web en el entorno cliente
+- **Unidad formativa:** UF1841
+- **Duración:** 60 horas
+- **Sesiones:** 255 minutos; pausas incluidas
+- **Referencia:** BOE-A-2011-19503, Anexo VIII. Contenidos históricos se adaptan a tecnologías actuales sin reducir objetivos.
 
 ## Calendario
 
