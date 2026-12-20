@@ -4,21 +4,23 @@
 
 **Certificado:** IFCD0210 · **Familia:** Informática y comunicaciones.
 
+**Módulo autónomo:** MF0491_3 no presupone conocimientos de MF0492_3; se parte de cero. [Volver al índice general](../README.md).
+
 **Referencia:** BOE-A-2011-19503, Anexo VIII. Contenidos históricos se adaptan a tecnología actual; objetivos se conservan.
 
 ## Unidades formativas
 
-- [**UF1841** — Elaboración de documentos web mediante lenguajes de marcas · 60 h](mf0491_3/uf1841.md)
+- [**UF1841** — Elaboración de documentos web mediante lenguajes de marcas · 60 h](uf1841.md)
 
   14 + resto; contenido; práctica; producto; comprobación por sesión.
-- [**UF1842** — Desarrollo y reutilización de componentes software y multimedia mediante lenguajes de guión · 90 h](mf0491_3/uf1842.md)
+- [**UF1842** — Desarrollo y reutilización de componentes software y multimedia mediante lenguajes de guión · 90 h](uf1842.md)
 
   21 + resto; contenido; práctica; producto; comprobación por sesión.
-- [**UF1843** — Aplicación de técnicas de usabilidad y accesibilidad en el entorno cliente · 30 h](mf0491_3/uf1843.md)
+- [**UF1843** — Aplicación de técnicas de usabilidad y accesibilidad en el entorno cliente · 30 h](uf1843.md)
 
   7 + resto; contenido; práctica; producto; comprobación por sesión.
 
-**Calendario aproximado:** 42 + resto sesiones; ajustar solapes. Evaluación per UF below.
+**Calendario aproximado:** 42 + resto sesiones; ajustar solapes. Evaluación por UF en cada unidad formativa.
 
 **Total por UF:** UF1841 14 + resto · UF1842 21 + resto · UF1843 7 + resto.
 
