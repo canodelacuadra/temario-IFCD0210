@@ -4,18 +4,20 @@
 
 **Certificado:** IFCD0210 · **Familia:** Informática y comunicaciones.
 
-**Módulo autónomo:** MF0492_3 no presupone MF0491_3 ni conocimientos previos de programación; se parte de cero. [Volver al índice general](../README.md).
+**Módulo autónomo:** MF0492_3 no presupone MF0491_3 ni conocimientos previos de programación, HTML, CSS o formularios; se parte de cero. [Volver al índice general](../README.md).
 
 **Referencia:** BOE-A-2011-19503, Anexo VIII (ficha modificada por RD 628/2013). Contenidos históricos se adaptan a tecnología actual; objetivos se conservan.
 
-**Stack orientativo:** Node.js + Express + SQLite + EJS para SSR y `fetch` + DOM para CSR. Enfoque en conceptos: el stack concreto puede sustituirse por otro equivalente (PHP, Java, Python) manteniendo los objetivos oficiales.
+**Stack orientativo:** Node.js + Express + SQLite + EJS para SSR, `fetch` + DOM para CSR y `express.static` para recursos estáticos. Enfoque en conceptos: el stack concreto puede sustituirse por otro equivalente (PHP, Java, Python) manteniendo los objetivos oficiales.
 
 **Secuencia oficial:** UF1844 → UF1845 → UF1846. Para cursar UF1845 debe haberse superado UF1844; para cursar UF1846, UF1844 y UF1845.
 
 ## Punto de partida
 
 - **Sin prerrequisitos didácticos:** UF1844 arranca con entorno de trabajo, terminal, Git, lógica de programación y JavaScript esencial antes de entrar en POO y desarrollo web.
-- **SSR y CSR desde los fundamentos:** EJS para renderizar HTML en servidor y `fetch` + DOM nativo para renderizar en cliente; sin framework SPA obligatorio.
+- **Nivelación web y formularios:** HTML semántico, CSS básico, responsive y formularios HTML accesibles desde cero (etiquetas, tipos, restricciones, autocomplete, errores y teclado), para alumnado que no haya cursado MF0491_3.
+- **SSR, CSR y recursos estáticos:** EJS para renderizar HTML en servidor, `fetch` + DOM nativo para renderizar en cliente, y `express.static` para CSS, JS, imágenes y recursos públicos; sin framework SPA obligatorio.
+- **Formatos de intercambio:** JSON como formato principal para APIs y datos, YAML para configuración y OpenAPI, y XML esencial (bien formado/válido, DTD/XSD, XPath/XSLT básicos y seguridad XXE) para cubrir CE1.4–CE1.5.
 - **Misma aplicación, tres pasos:** el proyecto de UF1844 crece con datos en UF1845 y con servicios distribuidos en UF1846.
 
 ## Unidades formativas
@@ -53,8 +55,8 @@ Cada sesión contiene:
 
 ### VS Code
 
-- Editor JS/JSON/SQL/XML/EJS/OpenAPI; autocompletado; extensiones; formato; lint; depuración.
-- Terminal integrado; VS Code + Git; cliente HTTP (REST Client, Thunder Client o similar); CLI de SQLite o cliente de BD; herramientas de desarrollo del navegador para inspeccionar DOM, red y consola.
+- Editor HTML/CSS/JS/JSON/YAML/SQL/XML/EJS/OpenAPI; autocompletado; extensiones; formato; lint; depuración; validadores HTML/CSS.
+- Terminal integrado; VS Code + Git; cliente HTTP (REST Client, Thunder Client o similar); CLI de SQLite o cliente de BD; herramientas de desarrollo del navegador para inspeccionar DOM, red, formularios y consola.
 - No exigir extensión concreta si el centro tiene herramienta propia.
 
 ### Git
@@ -75,7 +77,7 @@ Puede ayudar a:
 
 - explicar conceptos + errores;
 - proponer ejercicios + ejemplos + checklists;
-- generar borradores de código, SQL, XML, EJS, OpenAPI o documentación para analizar;
+- generar borradores de código, SQL, JSON/YAML, XML, EJS, OpenAPI o documentación para analizar;
 - revisar estructura + manejo de errores + seguridad básica + tests + documentación;
 - sugerir pruebas + casos límite;
 - resumir documentación oficial;
@@ -92,22 +94,25 @@ Requisitos:
 
 ## Enfoque por conceptos y adaptación tecnológica
 
-- **Stack orientativo:** Node.js + Express + SQLite + EJS para SSR y `fetch` + DOM para CSR; alternativa equivalente si el centro lo exige. Los objetivos oficiales están por encima de la sintaxis concreta.
-- **SSR con EJS:** el servidor genera HTML con plantillas (vistas, parciales, paso de datos, formularios, errores y escapado). EJS es el vehículo para entender el SSR; conceptos extrapolables a Pug, Handlebars, Blade o Thymeleaf. Evitar `<%- %>` con datos no confiables.
+- **Stack orientativo:** Node.js + Express + SQLite + EJS para SSR, `fetch` + DOM para CSR y `express.static` para estáticos; alternativa equivalente si el centro lo exige. Los objetivos oficiales están por encima de la sintaxis concreta.
+- **HTML/CSS y formularios:** nivelación desde cero orientada a vistas de servidor: HTML semántico, box model, Flexbox/Grid, responsive, contraste y foco; formularios accesibles con `label`, `fieldset`/`legend`, tipos de `input`, restricciones nativas, `autocomplete`, mensajes de error, teclado y validación en servidor obligatoria.
+- **Recursos estáticos:** distinguir recurso estático servido directamente (`express.static('public')` en Express; `DocumentRoot`/`Alias` y `Options -Indexes` en Apache), HTML renderizado en servidor (SSR), JSON para CSR y ficheros privados descargados con control de acceso. `public/` para CSS, JS e imágenes públicas; subidas privadas fuera de `express.static`.
+- **SSR con EJS:** el servidor genera HTML con plantillas (vistas, parciales, paso de datos, formularios con PRG, errores, CSRF y escapado). EJS es el vehículo para entender el SSR; conceptos extrapolables a Pug, Handlebars, Blade o Thymeleaf. Evitar `<%- %>` con datos no confiables.
 - **CSR con `fetch` + DOM:** el cliente consume JSON y construye/actualiza la interfaz con APIs seguras del DOM, eventos, estados de carga/error/vacío, accesibilidad y gestión de foco. Sin framework SPA obligatorio; React/Vue se presentan como evolución.
 - **SSR, CSR e híbrido:** comparar primera carga, SEO, interactividad, autenticación, complejidad y mantenimiento; una página SSR puede incluir una isla CSR y un formulario SSR puede mejorar progresivamente con `fetch`.
 - **Componente servidor (servlet):** rutas, controladores, middleware y servicios HTTP; **componente cliente (applet):** componente web que consume la API; **servicios distribuidos:** REST/OpenAPI/JWT/OAuth como práctica actual y SOAP/WSDL/UDDI/WS-Security/SAML/XACML como comparativa conceptual.
 - **POO:** clases, encapsulación, herencia, polimorfismo, composición, interfaces, excepciones; genéricos y sobrecarga de forma conceptual o con TypeScript si se decide; sin atarse a una biblioteca.
 - **SQL estándar:** SQLite para prácticas sin instalación; adaptar sintaxis si se usa MySQL/PostgreSQL. El objetivo es el estándar SQL y el acceso desde servidor, no un producto concreto.
-- **XML:** estándar de intercambio y configuración; DTD/XSD, XPath, XSLT y análisis desde servidor con conciencia de seguridad (XXE).
+- **JSON y YAML:** formatos protagonistas de intercambio y configuración; JSON para APIs, payloads y datos, con serialización, errores y JSON Schema; YAML para configuración y OpenAPI, con indentación, parseo seguro, valores por defecto y conversión JSON ↔ YAML.
+- **XML esencial:** lenguaje estándar de marcas extendido para CE1.4–CE1.5; estructura, bien formado frente a válido, namespaces, DTD/XSD, XPath/XSLT básicos, panorama de estándares XML (XHTML, XQuery, XAdES, XML-Encryption), parser seguro frente a XXE y criterio de elección frente a JSON/YAML.
 - **Proyecto evolutivo:** misma aplicación/repositorio en las tres UFs; los conceptos se reaprovechan y se documentan.
-- **Seguridad y licencias:** validar entradas, consultas preparadas, contraseñas con hash, secretos fuera de Git, cookies seguras, mínimo privilegio, dependencias con licencia compatible y sin datos personales reales.
+- **Seguridad y licencias:** validar entradas, consultas preparadas, contraseñas con hash, secretos fuera de Git, cookies seguras, mínimo privilegio, dependencias con licencia compatible y sin datos personales reales; no exponer `.env`, `node_modules`, `src`, BD ni `uploads/` privados desde `public/`.
 
 ## Fusión si hay solapes
 
-- UF1844 sugeridas: S4 + S8 (diseño/pruebas y errores/pruebas unitarias).
-- UF1845 sugeridas: S13 + S14 (XML) o S8 + S9 (objetos avanzados y otras estructuras).
+- UF1844 sugeridas: S9 + S17 (errores/pruebas/calidad y documentación/integración).
+- UF1845 sugeridas: S12 + S13 (JSON/YAML y XML esencial) o S8 + S9 (SQL V y estructuras alternativas).
 - UF1846 sugeridas: S5 + S6 (seguridad en servicios).
 - Conservar siempre **dos evaluaciones finales por UF** + condición de actividad complementaria.
 - Si sobran sesiones: profundizar proyecto + pruebas + seguridad + documentación + integración.
-- Contenidos obsoletos se omiten; objetivos equivalentes se cubren con Node.js/Express/EJS/`fetch` + POO + SQL/XML + REST + seguridad + documentación.
+- Contenidos obsoletos se omiten; objetivos equivalentes se cubren con Node.js/Express/EJS/`fetch`/estáticos + HTML/CSS/formularios + POO + SQL + JSON/YAML/XML + REST + seguridad + documentación.
