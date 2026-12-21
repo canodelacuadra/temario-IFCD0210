@@ -18,6 +18,7 @@
 - **Nivelación web y formularios:** HTML semántico, CSS básico, responsive y formularios HTML accesibles desde cero (etiquetas, tipos, restricciones, autocomplete, errores y teclado), para alumnado que no haya cursado MF0491_3.
 - **SSR, CSR y recursos estáticos:** EJS para renderizar HTML en servidor, `fetch` + DOM nativo para renderizar en cliente, y `express.static` para CSS, JS, imágenes y recursos públicos; sin framework SPA obligatorio.
 - **Formatos de intercambio:** JSON como formato principal para APIs y datos, YAML para configuración y OpenAPI, y XML esencial (bien formado/válido, DTD/XSD, XPath/XSLT básicos y seguridad XXE) para cubrir CE1.4–CE1.5.
+- **Portfolio y despliegue progresivo:** prototipo estático en GitHub Pages y aplicación Express en Render, con URL documentada en el README; la implantación formal se reserva para MF0493_3.
 - **Misma aplicación, tres pasos:** el proyecto de UF1844 crece con datos en UF1845 y con servicios distribuidos en UF1846.
 
 ## Unidades formativas
@@ -44,12 +45,38 @@ Cada sesión contiene:
 - **Práctica:** actividad aplicada.
 - **Producto:** evidencia verificable.
 - **Comprobación:** criterios mínimos.
-- **Proyecto evolutivo:** UF1844 S18–S19 · UF1845 S18–S19 · UF1846 S11–S12; sesiones previas aportan contenidos. Una misma aplicación y repositorio crecen desde el servidor hasta el acceso a datos y los servicios distribuidos.
+- **Proyecto evolutivo:** UF1844 S18–S19 · UF1845 S18–S19 · UF1846 S11–S12; sesiones previas aportan contenidos. Una misma aplicación y repositorio crecen desde el servidor hasta el acceso a datos y los servicios distribuidos, y se despliegan progresivamente (GitHub Pages/Render) manteniendo versión local funcional.
 - **Convocatoria1 + Convocatoria2 teórica/práctica por UF**; **dos últimas sesiones** por UF.
 - Convocatoria2 si no se aprobó Convocatoria1: recuperación + profundización.
 - Convocatoria2 si **todos** aprobaron Convocatoria1: **actividad complementaria**.
 - Complementaria: reto integrador; ampliación; mejora documentada; clínica; demostración; auditoría; prueba con usuario.
 - Convocatoria1 no incluye actividad complementaria.
+
+## Despliegue progresivo y portfolio
+
+Cada alumno construye un portfolio con repositorio, prototipo estático y aplicación desplegada. Es un despliegue ligero de portfolio, no la implantación formal del sistema.
+
+### Plataformas
+
+- **GitHub:** repositorio, commits, README con URL del prototipo y de la aplicación, instrucciones y limitaciones de despliegue.
+- **GitHub Pages:** prototipo HTML/CSS/formulario de UF1844 S5; solo recursos estáticos, sin Express, SSR, sesiones ni BD.
+- **Render:** aplicación Express real (SSR/CSR/API) desde UF1844 S18–S19, UF1845 S18–S19 y UF1846 S11–S12; despliegue desde GitHub, variables de entorno, logs y HTTPS. Verificar condiciones vigentes del plan gratuito (suspensión por inactividad, disco efímero).
+- **Alternativas:** Railway, Fly.io o la plataforma del centro si ya está disponible. Cloudflare/Netlify se pueden usar para el prototipo estático; para la app Express/SQLite exigirían adaptación del stack y no son la opción principal.
+
+### Hitos
+
+- **UF1844 S5:** publicar el prototipo en GitHub Pages (rama `gh-pages` o carpeta `docs/`) y anotar la URL en el README; si no hay cuenta o remoto, documentar y publicar en cuanto sea posible.
+- **UF1844 S17:** checklist de despliegue: `npm start`, `PORT` desde entorno, `.env.example`, ruta `/salud`, datos de ejemplo, README con URL e instrucciones.
+- **UF1844 S18–S19:** desplegar V1 y V2 en Render, comprobar vistas EJS, CSR, formularios, sesiones y estáticos en la URL pública y documentar URL y limitaciones.
+- **UF1845 S17–S19:** preparar despliegue con BD: scripts de creación/carga, datos sintéticos, variables de entorno, estrategia de seed/reinicio ante disco efímero (o BD gestionada/disco persistente si está disponible); redesplegar V1/V2 y verificar la demo pública.
+- **UF1846 S10–S12:** variables de entorno para claves de servicios, fallback y ruta `/salud`; desplegar V1/V2, verificar API, consumo de servicios, autenticación y fallback en la URL pública; documentar URL final.
+
+### Reglas y cautelas
+
+- **Sin secretos en Git:** claves y configuración sensible como variables de entorno de la plataforma; `.env.example` en el repo.
+- **Sin datos personales reales:** demo con datos sintéticos; limitar el alcance del entorno gratuito.
+- **Siempre versión local funcional:** la plataforma es una evidencia de portfolio, no el único soporte; la disponibilidad de un servicio gratuito no condiciona la evaluación. Si la plataforma falla o limita el acceso, se adjuntan URL, capturas, logs o vídeo breve y demo local.
+- **Límite con MF0493_3:** en MF0492_3 se hace despliegue ligero de portfolio (prototipo + app + URL + README). La implantación formal (entornos, servidores, dominios/TLS, seguridad de producción, backups/restauración, monitorización, empaquetado, scripts de instalación, CI/CD y documentación de implantación) se reserva para MF0493_3.
 
 ## Herramientas transversales
 
@@ -66,7 +93,7 @@ Cada sesión contiene:
 - Revisar `git status`, `git diff`, `git log`; `git add`, `git commit`, `git push`, `git restore`.
 - Ramas sencillas si procede; no reescribir historial.
 - No subir `node_modules`, temporales, `.env`, `.sqlite` con datos reales, volcados, contraseñas, tokens, claves ni datos personales.
-- **Proyecto/evaluación:** repo limpio + instrucciones + commit + URL si procede.
+- **Proyecto/evaluación:** repo limpio + instrucciones + commit + URL de prototipo/demo y limitaciones de despliegue documentadas.
 - Git no sustituye contenidos de UF1844–UF1846 ni evaluación.
 
 ### IA
