@@ -4,7 +4,7 @@ Repositorio público con el reparto de sesiones de los módulos formativos del c
 
 **Sesión:** 4 h 15 min · **Familia:** Informática y comunicaciones.
 
-**Módulos autónomos:** cada módulo puede cursarse por separado y parte de cero; no se presuponen contenidos del otro.
+**Módulos autónomos:** cada módulo puede cursarse por separado y parte de cero; no se presuponen contenidos de los demás módulos.
 
 ## Módulos
 
@@ -29,6 +29,16 @@ Repositorio público con el reparto de sesiones de los módulos formativos del c
 - [UF1846 — Desarrollo de aplicaciones web distribuidas](mf0492_3/uf1846.md)
 
 **Stack orientativo MF0492_3:** Node.js + Express + SQLite + EJS, con `fetch` y DOM para CSR; enfoque en conceptos.
+
+### MF0493_3 — Implantación de aplicaciones web en entornos internet, intranet y extranet · 90 h
+
+**Módulo único sin UF** · 21 sesiones orientativas + resto.
+
+**Módulo autónomo:** se trabaja sobre una aplicación web base proporcionada por el docente; no requiere haber cursado MF0491_3 ni MF0492_3.
+
+- [Temario del módulo + herramientas + evaluación](mf0493_3/temario.md)
+
+**Enfoque práctico MF0493_3:** WordPress + LocalWP, Astro, GitHub Pages/Cloudflare Pages, Netlify Forms, Render, Docker y Apache; Git transversal.
 
 ## Recursos
 
