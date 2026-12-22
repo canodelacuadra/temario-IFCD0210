@@ -33,18 +33,57 @@ Cada sesión contiene:
 - **Producto:** evidencia verificable.
 - **Comprobación:** criterios mínimos.
 - **Proyecto:** UF1841 S11–S12 · UF1842 S18–S19 · UF1843 S5 + evaluación; sesiones previas aportan contenidos.
+- **Publicación:** portfolio estático único en GitHub Pages (carpetas `uf1841/`, `uf1842/`, `uf1843/` y portada); Netlify como alternativa opcional.
 - **Convocatoria1 + Convocatoria2 teórica/práctica por UF**; **dos últimas sesiones** por UF.
 - Convocatoria2 si no se aprobó Convocatoria1: recuperación + profundización.
 - Convocatoria2 si **todos** aprobaron Convocatoria1: **actividad complementaria**.
 - Complementaria: reto integrador; ampliación; mejora documentada; clínica; demostración; auditoría; prueba con usuario.
 - Convocatoria1 no incluye actividad complementaria.
 
+## Publicación y portfolio
+
+Los proyectos de las tres UF se publican en un **portfolio estático y permanente** en GitHub Pages. El proyecto integrado deja de ser solo local: tiene URL pública, portada, README con enlaces y evidencia de funcionamiento.
+
+### Repositorio portfolio único (recomendado)
+
+```text
+portfolio-mf0491/
+  index.html            portada con enlaces a UF1841, UF1842 y UF1843
+  README.md             URL publicada, descripción, checklist y aprendizajes
+  uf1841/index.html     proyecto UF1841
+  uf1842/index.html     proyecto UF1842
+  uf1843/index.html     proyecto accesible final
+  assets/...            recursos compartidos si procede
+```
+
+- Publicar con GitHub Pages desde la rama `main` (raíz del repo o carpeta `/docs`).
+- Cada proyecto en su carpeta con `index.html` propio y rutas **relativas** (CSS, JS, imágenes, enlaces) para que funcione bajo `https://usuario.github.io/portfolio/uf1841/`.
+- Alternativa válida: un repositorio por UF y una portada de portfolio que enlace las tres URL. El repo único queda más ordenado y fácil de presentar.
+- **Plataforma principal: GitHub Pages**. MF0491_3 es HTML, CSS y JavaScript de cliente: no necesita servidor, BD ni sesiones. Usa el mismo repositorio Git, no exige cuentas adicionales y deja URL permanente.
+- **Netlify como alternativa opcional**: despliegue desde Git (con previews por rama) o arrastrando la carpeta del proyecto; útil si el centro lo usa, si Pages no está disponible o para comparar plataformas. No es obligatorio desplegar en ambas.
+
+### Hitos por UF
+
+- **UF1841 S11–S12:** publicar V1 en S11 y V2 en S12 dentro de `uf1841/`; comprobar rutas relativas de CSS/imágenes, enlaces, 404, móvil y accesibilidad básica; URL en README, enlace desde la portada y tag `entrega-uf1841`.
+- **UF1842 S18–S19:** publicar V1 en S18 y V2 en S19 dentro de `uf1842/`; comprobar `fetch` con API pública con CORS o datos mock/locales, **sin secretos ni backend**, rutas de módulos JS/estáticos, consola, interacción, multimedia y accesibilidad; URL en README, enlace desde la portada y tag `entrega-uf1842`.
+- **UF1843 S3–S5:** auditar las URL publicadas de UF1841/UF1842 (o un sitio de muestra si no existen) y publicar la versión accesible final en `uf1843/`; verificar la URL con Lighthouse/axe y teclado, documentar correcciones y retest; URL en README, enlace desde la portada y tag `entrega-uf1843`.
+- **Cierre del módulo:** portada `index.html` con los tres proyectos, descripción breve y curso; README con las tres URL, evidencias y aprendizajes; repo limpio y etiquetado.
+
+### Reglas y cautelas
+
+- Publicar los **hitos/proyectos finales** de cada UF, no todos los ejercicios de práctica.
+- Usar alias/usuario y datos ficticios: **sin nombres ni datos personales reales**. Si el alumnado es menor o el centro lo requiere, confirmar autorización y usar la organización/GitHub Classroom del centro.
+- **Sin secretos en el repo:** nada de claves, tokens, contraseñas ni `.env`. En cliente, `fetch` solo a APIs públicas con CORS o a datos mock/locales; no depender de backend ni de rutas locales `file://`.
+- Solo contenido estático: no prometer sesiones, servidor ni BD en este módulo.
+- Si no hay cuenta/remoto o falla la red o la plataforma: mantener entrega local, documentar URL pendiente, capturas/evidencia y publicar en cuanto sea posible. La disponibilidad de GitHub Pages/Netlify **no condiciona la evaluación** de los CE; Netlify, un repositorio de la organización o el servicio del centro son alternativas válidas.
+- Conservar copia local del portfolio y no reescribir el historial publicado; usar commits y tags de entrega.
+
 ## Herramientas transversales
 
 ### VS Code
 
 - Editor HTML/CSS/JS; autocompletado; extensiones; validación; formato.
-- Terminal integrado; VS Code + Git; inspección; Live Server u otro servidor local.
+- Terminal integrado; VS Code + Git; inspección; Live Server u otro servidor local; publicación en GitHub Pages y DevTools/validadores.
 - No exigir extensión concreta si el centro tiene herramienta propia.
 
 ### Git
@@ -53,8 +92,9 @@ Cada sesión contiene:
 - **Cada práctica:** commit pequeño + mensaje claro.
 - Revisar `git status`, `git diff`, `git log`; `git add`, `git commit`, `git push`, `git restore`.
 - Ramas sencillas si procede; no reescribir historial.
-- No subir `node_modules`, temporales, `.env`, contraseñas, datos personales.
-- **Proyecto/evaluación:** repo limpio + instrucciones + commit + URL.
+- No subir `node_modules`, temporales, `.env`, contraseñas, claves/tokens ni datos personales reales.
+- **Proyecto/evaluación:** repo limpio + instrucciones + commit + URL de la carpeta de UF y portada del portfolio + tags de entrega.
+- Publicar en GitHub Pages (Netlify opcional como alternativa); no reescribir historial ya publicado y mantener copia local.
 - Git no sustituye contenidos de UF1841–UF1843 ni evaluación.
 
 ### IA
